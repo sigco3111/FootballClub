@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>축구 클럽 매니저</title>
+    <!-- 파비콘 -->
+    <link rel="icon" href="/FootballClub/assets/favicon-B5yNIYQv.svg" type="image/svg+xml">
+    <link rel="icon" href="/FootballClub/assets/favicon-DPtzwQ_D.ico" sizes="any">
+    <link rel="icon" href="/FootballClub/assets/favicon-DPtzwQ_D.ico" sizes="32x32">
+    <link rel="icon" href="/FootballClub/assets/favicon-DPtzwQ_D.ico" sizes="16x16">
+    <link rel="apple-touch-icon" href="/FootballClub/assets/favicon-DPtzwQ_D.ico">
+    <!-- 스타일 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom animation for modal */
+        @keyframes modalFadeIn {
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+        .animate-modalFadeIn {
+          animation: modalFadeIn 0.3s forwards;
+        }
+
+        /* Custom scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; /* bg-gray-800 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #374151; /* bg-gray-700 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4b5563; /* bg-gray-600 */
+        }
+        body, html {
+            scrollbar-width: thin;
+            scrollbar-color: #374151 #1f2937;
+        }
+
+        /* Renamed animation for MatchResultModal log items */
+        @keyframes fadeInLogItemAnimation { /* Renamed keyframes */
+          from { opacity: 0; transform: translateY(3px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeInLogItem { /* Class name matches component usage */
+          animation: fadeInLogItemAnimation 0.4s ease-out forwards;
+        }
+
+         /* Renamed animation for MatchResultModal final result */
+        @keyframes fadeInElementAnimation { /* Renamed keyframes */
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        .animate-fadeInElement { /* Class name matches component usage */
+          animation: fadeInElementAnimation 0.5s ease-out forwards;
+        }
+
+    </style>
+
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "uuid": "https://esm.sh/uuid@^11.1.0",
+    "recharts": "https://esm.sh/recharts@^2.15.3"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/FootballClub/assets/index-Bu-unzzO.js"></script>
+</head>
+<body class="bg-gray-900">
+    <div id="root"></div>
+</body>
+</html>
